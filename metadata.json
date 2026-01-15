@@ -1,0 +1,7 @@
+{
+  "name": " GlowArtistry - Professional Makeup Booking Platform",
+  "description": "A high-end service booking platform for makeup artists featuring elegant design, calendar-based scheduling, and smart beauty assistance using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
